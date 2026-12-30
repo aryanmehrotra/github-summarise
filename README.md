@@ -22,8 +22,8 @@ This project fetches various GitHub activities (issues created, pull requests re
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/github-activity-fetcher.git
-   cd github-activity-fetcher
+   git clone https://github.com/aryanmehrotra/github-summarise.git
+   cd github-summarise
    ```
    
 2. Install dependencies
